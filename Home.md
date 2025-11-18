@@ -3,7 +3,7 @@ Welcome to the Agentic Portal Quickstart wiki!
 This wiki contains screenshots and additional information about the Agentic Portal Quickstart.
 
 ## Landing page
-<img width="1285" alt="image" src="https://github.com/user-attachments/assets/00292d8c-1eb6-4750-8994-bb2e46fea864" />
+<img width="1429" alt="image" src="https://github.com/user-attachments/assets/3a535cb9-0e6a-4569-a1ba-bbc6d3762362" />
 
 ## Sign in
 <img width="1334" alt="image" src="https://github.com/user-attachments/assets/69721e0b-0556-4456-86db-c8fcd005a7a1" />
