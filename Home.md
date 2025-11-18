@@ -1,6 +1,6 @@
 Welcome to the Agentic Portal Quickstart wiki!
 
-<img width="1334" alt="Screenshot From 2025-11-18 09-12-15" src="https://github.com/user-attachments/assets/91e79f01-f0e2-4329-9066-a17fd4f4ce18" />
+<img width="1285" alt="image" src="https://github.com/user-attachments/assets/00292d8c-1eb6-4750-8994-bb2e46fea864" />
 
 This is an experimental portal that runs in a single container and offers users a catalogue and frontend experience for browsing, testing & authenticating for agentic APIs.
 
