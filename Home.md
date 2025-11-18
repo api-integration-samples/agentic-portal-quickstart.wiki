@@ -24,7 +24,7 @@ This wiki contains screenshots and additional information about the Agentic Port
 <img width="1347" alt="image" src="https://github.com/user-attachments/assets/009bc429-c5c2-4c29-90f0-2a89c3b421f4" />
 
 ## Chat with Apigee Portal Agent
-Coming soon!
+<img width="1453" alt="image" src="https://github.com/user-attachments/assets/abef1f36-8ed1-487e-8101-15d205bdc245" />
 
 ## View A2A details
 <img width="1229"  alt="image" src="https://github.com/user-attachments/assets/5a5ab640-d616-40c2-92dc-4160c8af61af" />
